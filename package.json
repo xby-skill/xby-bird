@@ -1,0 +1,37 @@
+{
+  "name": "xby-bird",
+  "version": "1.0.0",
+  "description": "检测并识别图片中的鸟类。",
+  "keywords": [
+    "xby-bird",
+    "xby",
+    "bird",
+    "鸟类",
+    "识别"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "cordis.patch.yml"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xby_skill/xby-bird.git"
+  },
+  "homepage": "",
+  "bugs": {
+    "url": "https://github.com/xby_skill/xby-bird/issues"
+  },
+  "author": "",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
